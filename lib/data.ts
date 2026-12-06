@@ -30,6 +30,15 @@ export const education = [
     description:
       "Formation générale en développement Full-stack (React, Tailwind css)",
   },
+
+  {
+    id: 1,
+    school: "Aitech",
+    degree: "Technicien Reseau",
+    year: "2025",
+    description:
+      "Intervention sur le terrain pour le dépannage et la maintenance des réseaux informatiques des entreprises clientes. Diagnostic et résolution des problèmes matériels et réseaux. Installation configuration, test d'équipements réseaux.",
+  },
 ];
 
 export const projects = [
@@ -69,5 +78,15 @@ export const projects = [
     stack: ["React", "Tailwind CSS"],
     github: "https://www.dri-vale.online",
     type: "Dri valé",
+  },
+
+  {
+    id: 4,
+    title: "Mon Djossi",
+    description:
+      "Logiciel de gestion de stock",
+    stack: ["React", "Tailwind CSS, claude AI"],
+    github: "https://www.Mon-djossi.shop",
+    type: "Mon Djossi",
   },
 ];
